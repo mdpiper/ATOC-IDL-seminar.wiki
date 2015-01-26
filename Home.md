@@ -13,7 +13,9 @@ Exelis VIS
 
 ## Agenda
 1. Why IDL?
+1. IDL Help
 1. The command line and the Workbench
+1. Data types, data structures, and control statements
 1. Graphics
 1. An in-depth example
 
