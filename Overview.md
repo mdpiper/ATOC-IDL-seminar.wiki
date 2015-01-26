@@ -10,4 +10,13 @@ Mark Piper (mark.piper@colorado.edu)
 Chris Torrence and Dain Cilke<br>
 Exelis VIS
 
+### Schedule
+| When? | What? |
+| -----------: | :------ |
+| 9:30 - 10:45 | Mostly lecture, with short examples |
+|10:45 - 11:00 | Break |
+|11:00 - 12:15 | Dissection of in-depth example |
+
+
+
 
