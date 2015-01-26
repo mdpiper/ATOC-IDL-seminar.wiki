@@ -10,6 +10,12 @@ Mark Piper (mark.piper@colorado.edu)
 Chris Torrence and Dain Cilke<br>
 Exelis VIS
 
+### Agenda
+1. Why IDL?
+1. The command line and the Workbench
+1. Graphics
+1. An in-depth example
+
 ### Schedule
 | When? | What? |
 | -----------: | :------ |
