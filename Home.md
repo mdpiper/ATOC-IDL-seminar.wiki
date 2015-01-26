@@ -1,7 +1,7 @@
 # ATOC IDL Seminar
 
 2015 January 29<br>
-9:30 am -- 12:15 pm<br>
+9:30 am - 12:15 pm<br>
 D318 LASP<br>
 
 ### Instructor
