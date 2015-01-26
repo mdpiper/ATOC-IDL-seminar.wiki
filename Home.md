@@ -4,20 +4,20 @@
 9:30 am - 12:15 pm<br>
 D318 LASP<br>
 
-### Instructor
+**Instructor:**<br>
 Mark Piper (mark.piper@colorado.edu)
 
-### Special Guests
+**Special Guests:**<br>
 Chris Torrence and Dain Cilke<br>
 Exelis VIS
 
-### Agenda
+## Agenda
 1. Why IDL?
 1. The command line and the Workbench
 1. Graphics
 1. An in-depth example
 
-### Schedule
+## Schedule
 | When? | What? |
 | -----------: | :------ |
 | 9:30 - 10:45 | Mostly lecture, with short examples |
